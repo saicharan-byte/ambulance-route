@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Intelligent Ambulance Routing System - Project Poster</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Roboto+Condensed:wght@700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+@page{size:landscape;margin:0}
+body{font-family:'Roboto',sans-serif;background:#0a1628;color:#1e293b;display:flex;justify-content:center;align-items:center;min-height:100vh;padding:20px}
+.poster{width:1400px;background:#fff;border:4px solid #0f3460;border-radius:6px;overflow:hidden;box-shadow:0 0 40px rgba(15,52,96,.4)}
+/* HEADER */
+.header{background:linear-gradient(135deg,#0f3460 0%,#16213e 50%,#0f3460 100%);padding:18px 30px;text-align:center;position:relative;border-bottom:4px solid #e94560}
+.header h1{font-family:'Roboto Condensed',sans-serif;font-size:32px;color:#fff;letter-spacing:2px;text-transform:uppercase;text-shadow:2px 2px 4px rgba(0,0,0,.5)}
+.header .subtitle{font-size:14px;color:#53c0f0;font-style:italic;margin-top:4px;letter-spacing:1px}
+.header .icon-left,.header .icon-right{position:absolute;top:50%;transform:translateY(-50%);font-size:40px}
+.header .icon-left{left:25px}.header .icon-right{right:25px}
+/* CONTENT GRID */
+.content{display:grid;grid-template-columns:300px 1fr 300px;gap:0;padding:0}
+.col-left,.col-right{padding:10px}
+.col-center{padding:10px;border-left:2px solid #e2e8f0;border-right:2px solid #e2e8f0}
+/* SECTION BOX */
+.section{margin-bottom:10px;border:1.5px solid #cbd5e1;border-radius:6px;overflow:hidden}
+.section-header{background:linear-gradient(90deg,#0f3460,#1a4a7a);color:#fff;padding:6px 12px;font-size:13px;font-weight:700;letter-spacing:.5px;display:flex;align-items:center;gap:6px}
+.section-header .num{background:#e94560;color:#fff;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0}
+.section-body{padding:8px 10px;font-size:10.5px;line-height:1.5;background:#f8fafc}
+.section-body p{margin-bottom:4px}
+.section-body ul{padding-left:14px;margin:2px 0}
+.section-body li{margin-bottom:2px}
+.section-body .label{font-weight:700;color:#0f3460}
+/* MODULE BOX (colored) */
+.module-box{margin-bottom:8px;border-radius:5px;overflow:hidden;border:1.5px solid}
+.module-box .mod-header{padding:5px 10px;font-size:12px;font-weight:700;color:#fff;display:flex;align-items:center;gap:6px}
+.module-box .mod-body{padding:6px 10px;font-size:10px;line-height:1.5;background:#fff}
+.module-box .mod-body b{color:#1e293b}
+/* Colors per module */
+.mod-search{border-color:#2563eb}.mod-search .mod-header{background:#2563eb}
+.mod-csp{border-color:#7c3aed}.mod-csp .mod-header{background:#7c3aed}
+.mod-adv{border-color:#dc2626}.mod-adv .mod-header{background:#dc2626}
+.mod-prob{border-color:#059669}.mod-prob .mod-header{background:#059669}
+.mod-peas{border-color:#0891b2}.mod-peas .mod-header{background:#0891b2}
+/* SOFTWARE TABLE */
+table.sw{width:100%;border-collapse:collapse;font-size:10px;margin-top:4px}
+table.sw th{background:#0f3460;color:#fff;padding:4px 6px;text-align:left;font-size:10px}
+table.sw td{padding:3px 6px;border-bottom:1px solid #e2e8f0}
+table.sw tr:nth-child(even) td{background:#f1f5f9}
+/* ARCHITECTURE */
+.arch-diagram{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;padding:6px;background:#f0f9ff;border-radius:4px;margin:4px 0}
+.arch-box{background:linear-gradient(135deg,#0f3460,#1a4a7a);color:#fff;padding:5px 8px;border-radius:4px;font-size:9px;font-weight:700;text-align:center;min-width:70px}
+.arch-arrow{color:#0f3460;font-size:16px;font-weight:900}
+/* ADVANTAGES */
+.advantages{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:4px}
+.adv-item{text-align:center;padding:6px 4px;background:#f0f9ff;border-radius:4px;border:1px solid #bae6fd}
+.adv-item .adv-icon{font-size:20px;margin-bottom:2px}
+.adv-item .adv-text{font-size:9px;font-weight:600;color:#0f3460}
+/* FOOTER */
+.footer{background:linear-gradient(90deg,#0f3460,#16213e);color:#94a3b8;padding:10px 30px;font-size:10px;display:flex;justify-content:space-between;align-items:center;border-top:3px solid #e94560}
+.footer b{color:#e2e8f0}
+/* STUDENT/GUIDE SECTION */
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:6px}
+.info-box{border:1px solid #cbd5e1;border-radius:4px;padding:6px 8px;background:#f8fafc}
+.info-box .info-title{font-size:10px;font-weight:700;color:#0f3460;margin-bottom:3px;border-bottom:1px solid #e2e8f0;padding-bottom:2px}
+.info-box .info-line{font-size:10px;color:#64748b;margin:2px 0}
+.info-box .blank{border-bottom:1px dotted #94a3b8;display:inline-block;min-width:120px;margin-left:4px}
+/* OUTPUT SCREENS */
+.screen-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.screen-box{background:#1e293b;border-radius:4px;padding:6px 8px;color:#10b981;font-family:'Courier New',monospace;font-size:8.5px;line-height:1.4}
+.screen-box .screen-title{color:#f59e0b;font-weight:700;font-size:9px;margin-bottom:3px;font-family:'Roboto',sans-serif}
+</style>
+</head>
+<body>
+<div class="poster">
+<!-- HEADER -->
+<div class="header">
+  <div class="icon-left">🚑</div>
+  <h1>Intelligent Ambulance Routing System</h1>
+  <div class="subtitle">AI-based Emergency Route Optimization using Search, CSP, Adversarial Search &amp; Probabilistic Reasoning</div>
+  <div class="icon-right">🏥</div>
+</div>
+
+<!-- STUDENT/GUIDE INFO -->
+<div style="padding:8px 20px;background:#f0f4f8;border-bottom:2px solid #e2e8f0">
+<div class="info-grid">
+  <div class="info-box">
+    <div class="info-title">👤 STUDENT DETAILS</div>
+    <div class="info-line">1. Name: <span class="blank"></span> &nbsp; ID: <span class="blank" style="min-width:80px"></span></div>
+    <div class="info-line">2. Name: <span class="blank"></span> &nbsp; ID: <span class="blank" style="min-width:80px"></span></div>
+    <div class="info-line">3. Name: <span class="blank"></span> &nbsp; ID: <span class="blank" style="min-width:80px"></span></div>
+  </div>
+  <div class="info-box">
+    <div class="info-title">🎓 UNDER THE SUPERVISION OF</div>
+    <div class="info-line">Guide Name: <span class="blank"></span></div>
+    <div class="info-line">Department: <span class="blank"></span></div>
+    <div class="info-line">Institution: <span class="blank"></span></div>
+  </div>
+</div>
+</div>
+
+<div class="content">
+<!-- LEFT COLUMN -->
+<div class="col-left">
+
+  <!-- 1. INTRODUCTION -->
+  <div class="section">
+    <div class="section-header"><span class="num">1</span>INTRODUCTION</div>
+    <div class="section-body">
+      <p>The <b>Intelligent Ambulance Routing System</b> is an AI-powered application that finds the optimal route for ambulances in emergency situations. It models a city as a weighted graph and applies multiple AI techniques — search algorithms, constraint satisfaction, adversarial reasoning, and probabilistic inference — to minimize response time, select the best hospital, and handle dynamic obstacles like traffic and accidents.</p>
+      <p>The system is designed as a <b>Utility-Based Agent</b> that maximizes a utility function combining travel time, path cost, patient priority, and hospital suitability.</p>
+    </div>
+  </div>
+
+  <!-- 2. SYSTEM ARCHITECTURE -->
+  <div class="section">
+    <div class="section-header"><span class="num">2</span>SYSTEM ARCHITECTURE</div>
+    <div class="section-body">
+      <div class="arch-diagram">
+        <div class="arch-box">PEAS &amp;<br>Data Structures</div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-box">City Graph<br>&amp; Map</div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-box">Search<br>Algorithms</div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-box">CSP<br>Dispatch</div>
+      </div>
+      <div class="arch-diagram" style="margin-top:2px">
+        <div class="arch-box">Adversarial<br>Search</div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-box">HMM &amp;<br>Bayesian</div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-box">GUI &amp;<br>Simulation</div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-box" style="background:#e94560">Decision<br>Output</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. SOFTWARE DETAILS -->
+  <div class="section">
+    <div class="section-header"><span class="num">3</span>SOFTWARE DETAILS</div>
+    <div class="section-body">
+      <table class="sw">
+        <tr><th>Component</th><th>Technology / Tools</th></tr>
+        <tr><td>Programming Language</td><td>Python 3.x</td></tr>
+        <tr><td>Graph / Data Structures</td><td>Custom Classes (CityGraph, Node, Edge)</td></tr>
+        <tr><td>Search Algorithms</td><td>BFS, DFS, UCS, Greedy BFS, A*</td></tr>
+        <tr><td>CSP Solver</td><td>MRV + Backtracking + LCV + SAT</td></tr>
+        <tr><td>Adversarial Search</td><td>Minimax, Alpha-Beta, Expectimax</td></tr>
+        <tr><td>Probabilistic</td><td>HMM (Viterbi, Forward), Bayesian Net</td></tr>
+        <tr><td>GUI / Front End</td><td>Tkinter (Canvas, ScrolledText)</td></tr>
+        <tr><td>Dev Environment</td><td>VS Code / PyCharm</td></tr>
+        <tr><td>Operating System</td><td>Windows / Linux</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- 7. CONCLUSION -->
+  <div class="section">
+    <div class="section-header"><span class="num">7</span>CONCLUSION</div>
+    <div class="section-body">
+      <p>The Intelligent Ambulance Routing System integrates search techniques (BFS, DFS, UCS, A*), constraint satisfaction (MRV + Backtracking), adversarial reasoning (Minimax, Alpha-Beta Pruning), and probabilistic models (HMM, Bayesian Networks) to build a robust decision support system. It provides accurate, efficient, and ethical solutions to complex real-world emergency routing problems, adapting dynamically to traffic, obstacles, and patient priorities.</p>
+    </div>
+  </div>
+
+</div>
+
+<!-- CENTER COLUMN -->
+<div class="col-center">
+
+  <!-- 4. ALGORITHMS AND MODULES -->
+  <div class="section">
+    <div class="section-header"><span class="num">4</span>ALGORITHMS &amp; THEIR USES (ALL MODULES)</div>
+    <div class="section-body" style="padding:6px">
+
+      <!-- Module 1: PEAS -->
+      <div class="module-box mod-peas">
+        <div class="mod-header">🎯 MODULE 1: PEAS &amp; DATA STRUCTURES</div>
+        <div class="mod-body">
+          <b>Framework:</b> Performance, Environment, Actuators, Sensors<br>
+          <b>Agent Type:</b> Utility-Based Agent (maximizes route utility)<br>
+          <b>Environment:</b> Partially Observable, Stochastic, Dynamic, Multi-Agent<br>
+          <b>Data Structures:</b> Graphs (adjacency list), Trees (search tree), Priority Queues, Sets (visited), Dictionaries (heuristics, CPTs)
+        </div>
+      </div>
+
+      <!-- Module 2: Search -->
+      <div class="module-box mod-search">
+        <div class="mod-header">🔍 MODULE 2: UNINFORMED &amp; INFORMED SEARCH</div>
+        <div class="mod-body">
+          <b>Algorithms:</b> BFS, DFS, Uniform Cost Search (UCS), Greedy Best-First Search, A* Search<br>
+          <b>Heuristics:</b> Euclidean Distance, Manhattan, Traffic-Based, Emergency Priority, Combined Heuristic<br>
+          <b>Uses:</b> Pathfinding from ambulance to hospital, route optimization, hospital selection (weighted scoring), obstacle detection &amp; rerouting, dynamic traffic simulation (7 scenarios), performance evaluation &amp; algorithm comparison
+        </div>
+      </div>
+
+      <!-- Module 3: CSP -->
+      <div class="module-box mod-csp">
+        <div class="mod-header">🧩 MODULE 3: CONSTRAINT SATISFACTION PROBLEMS (CSP)</div>
+        <div class="mod-body">
+          <b>Algorithms:</b> MRV (Minimum Remaining Values), Backtracking with Forward Checking, LCV (Least Constraining Value), Local Search (Min-Conflicts), SAT Constraint Checking<br>
+          <b>Variables:</b> Each emergency call &nbsp;|&nbsp; <b>Domains:</b> Available hospitals<br>
+          <b>Constraints:</b> Bed capacity, ICU availability, max distance, specialty match, no-entry zones<br>
+          <b>Uses:</b> Multi-ambulance dispatch — assign multiple emergencies to hospitals simultaneously while respecting all capacity and distance constraints
+        </div>
+      </div>
+
+      <!-- Module 4: Adversarial -->
+      <div class="module-box mod-adv">
+        <div class="mod-header">⚔️ MODULE 4: ADVERSARIAL SEARCH</div>
+        <div class="mod-body">
+          <b>Algorithms:</b> Minimax, Alpha-Beta Pruning, Expectimax, Multi-Agent Reasoning<br>
+          <b>Game Model:</b> MAX player = Ambulance (minimize cost) vs MIN player = Environment/Traffic (maximize cost)<br>
+          <b>Evaluation Function:</b> Combines heuristic distance, traffic score, road condition, cost penalty, progress bonus<br>
+          <b>Uses:</b> Strategic route decision under adversarial traffic, depth-limited evaluation, stochastic traffic modeling (70% no change, 20% +1, 10% +2), multi-ambulance coordination
+        </div>
+      </div>
+
+      <!-- Module 5: Probabilistic -->
+      <div class="module-box mod-prob">
+        <div class="mod-header">📊 MODULE 5: REASONING UNDER UNCERTAINTY</div>
+        <div class="mod-body">
+          <b>HMM Algorithms:</b> Forward Algorithm, Viterbi Algorithm, Posterior Decoding<br>
+          <b>Hidden States:</b> Peak Hour, Bad Weather, Delay in Route, Traffic Congestion, Patient Condition, Accident<br>
+          <b>Bayesian Network:</b> DAG inference — Weather → TrafficLevel ← TimeOfDay → DelayCause ← Accident<br>
+          <b>Bayes' Rule:</b> P(Cause|Evidence) = P(Evidence|Cause) × P(Cause) / P(Evidence)<br>
+          <b>Uses:</b> Bottleneck diagnosis ("WHY did a delay occur?"), route delay probability analysis, delay cause prediction, actionable recommendations
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- RIGHT COLUMN -->
+<div class="col-right">
+
+  <!-- 5. OUTPUT SCREENS -->
+  <div class="section">
+    <div class="section-header"><span class="num">5</span>OUTPUT SCREENS</div>
+    <div class="section-body" style="padding:6px">
+      <div class="screen-grid">
+        <div class="screen-box">
+          <div class="screen-title">Screen 1: Route Finding</div>
+          Algorithm: A* Search<br>
+          Path: A → I1 → I2 → I3 → I13 → I14 → H1<br>
+          Cost: 21.30 | ETA: 3.2 min<br>
+          Nodes explored: 8
+        </div>
+        <div class="screen-box">
+          <div class="screen-title">Screen 2: Algorithm Comparison</div>
+          BFS &nbsp;| Cost: 24.50 | Explored: 15<br>
+          DFS &nbsp;| Cost: 28.10 | Explored: 9<br>
+          UCS &nbsp;| Cost: 21.30 | Explored: 12 ✓<br>
+          A* &nbsp;&nbsp;| Cost: 21.30 | Explored: 8 &nbsp;✓
+        </div>
+        <div class="screen-box">
+          <div class="screen-title">Screen 3: CSP Dispatch</div>
+          EM-1: Cardiac → City General<br>
+          EM-2: Trauma → Trauma Center<br>
+          EM-3: Fever → Heart Care<br>
+          Backtracks: 0 | MRV+LCV
+        </div>
+        <div class="screen-box">
+          <div class="screen-title">Screen 4: HMM Diagnosis</div>
+          Primary: Traffic Congestion (34%)<br>
+          Secondary: Peak Hour (28%)<br>
+          Viterbi Path: [TC, TC, PH, TC]<br>
+          Rec: Use priority lanes
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6. ADVANTAGES -->
+  <div class="section">
+    <div class="section-header"><span class="num">6</span>ADVANTAGES</div>
+    <div class="section-body">
+      <div class="advantages">
+        <div class="adv-item"><div class="adv-icon">⚡</div><div class="adv-text">Efficient Problem Solving</div></div>
+        <div class="adv-item"><div class="adv-icon">🔄</div><div class="adv-text">Handles Dynamic Scenarios</div></div>
+        <div class="adv-item"><div class="adv-icon">🎯</div><div class="adv-text">Optimal Decision Making</div></div>
+        <div class="adv-item"><div class="adv-icon">🏥</div><div class="adv-text">Reliable &amp; Robust System</div></div>
+        <div class="adv-item"><div class="adv-icon">📊</div><div class="adv-text">Probabilistic Reasoning</div></div>
+        <div class="adv-item"><div class="adv-icon">✅</div><div class="adv-text">Explainable AI</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 8. ACKNOWLEDGEMENT -->
+  <div class="section">
+    <div class="section-header"><span class="num">8</span>ACKNOWLEDGEMENT</div>
+    <div class="section-body">
+      <p>We express our sincere gratitude to our project guide, faculty members, and the department for their valuable guidance, support, and encouragement throughout the development of this project.</p>
+    </div>
+  </div>
+
+  <!-- 9. REFERENCES -->
+  <div class="section">
+    <div class="section-header"><span class="num">9</span>REFERENCES</div>
+    <div class="section-body">
+      <ul style="font-size:9.5px">
+        <li>Russell, S. & Norvig, P. <i>Artificial Intelligence: A Modern Approach</i></li>
+        <li>Poole, D. & Mackworth, A. <i>AI: Foundations of Computational Agents</i></li>
+        <li>AIMA (AI: A Modern Approach) – Online Resources</li>
+        <li>Research Papers on A*, CSP, Adversarial Search, HMMs & Bayesian Networks</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 10. KEY MODULES -->
+  <div class="section">
+    <div class="section-header"><span class="num">10</span>KEY PROJECT MODULES</div>
+    <div class="section-body" style="font-size:9.5px">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:2px">
+        <div>• pathfinding.py</div><div>• city_graph.py</div>
+        <div>• csp_solver.py</div><div>• heuristics.py</div>
+        <div>• adversarial_search.py</div><div>• traffic_manager.py</div>
+        <div>• hmm_reasoning.py</div><div>• hospital_selector.py</div>
+        <div>• bayesian_network.py</div><div>• obstacle_handler.py</div>
+        <div>• gui.py</div><div>• simulation.py</div>
+        <div>• peas.py</div><div>• main.py</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  <span><b>Department of _______________</b></span>
+  <span><b>Academic Year: 2025 – 2026</b></span>
+  <span><b>Building Intelligent Systems for a Better Tomorrow</b></span>
+</div>
+
+</div>
+</body>
+</html>

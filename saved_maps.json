@@ -1,0 +1,5550 @@
+[
+  {
+    "name": "Default City Map",
+    "timestamp": 1780903198.3543518,
+    "nodes": [
+      {
+        "id": "A",
+        "name": "Ambulance Base",
+        "type": "Ambulance",
+        "x": 50,
+        "y": 400,
+        "extra": {}
+      },
+      {
+        "id": "H1",
+        "name": "City General Hospital",
+        "type": "Hospital",
+        "x": 500,
+        "y": 100,
+        "extra": {
+          "beds": 120,
+          "icu": 20,
+          "emergency": true,
+          "specialty": "General"
+        }
+      },
+      {
+        "id": "H2",
+        "name": "Heart Care Center",
+        "type": "Hospital",
+        "x": 700,
+        "y": 350,
+        "extra": {
+          "beds": 80,
+          "icu": 15,
+          "emergency": true,
+          "specialty": "Cardiology"
+        }
+      },
+      {
+        "id": "H3",
+        "name": "Trauma Center",
+        "type": "Hospital",
+        "x": 300,
+        "y": 50,
+        "extra": {
+          "beds": 60,
+          "icu": 25,
+          "emergency": true,
+          "specialty": "Trauma"
+        }
+      },
+      {
+        "id": "H4",
+        "name": "Children's Hospital",
+        "type": "Hospital",
+        "x": 650,
+        "y": 500,
+        "extra": {
+          "beds": 90,
+          "icu": 10,
+          "emergency": true,
+          "specialty": "Pediatrics"
+        }
+      },
+      {
+        "id": "I1",
+        "name": "Main St & 1st Ave",
+        "type": "Intersection",
+        "x": 150,
+        "y": 400,
+        "extra": {}
+      },
+      {
+        "id": "I2",
+        "name": "Main St & 2nd Ave",
+        "type": "Intersection",
+        "x": 250,
+        "y": 400,
+        "extra": {}
+      },
+      {
+        "id": "I3",
+        "name": "Main St & 3rd Ave",
+        "type": "Intersection",
+        "x": 350,
+        "y": 400,
+        "extra": {}
+      },
+      {
+        "id": "I4",
+        "name": "Park Rd & 1st Ave",
+        "type": "Intersection",
+        "x": 150,
+        "y": 300,
+        "extra": {}
+      },
+      {
+        "id": "I5",
+        "name": "Park Rd & 2nd Ave",
+        "type": "Intersection",
+        "x": 250,
+        "y": 300,
+        "extra": {}
+      },
+      {
+        "id": "I6",
+        "name": "Park Rd & 3rd Ave",
+        "type": "Intersection",
+        "x": 350,
+        "y": 300,
+        "extra": {}
+      },
+      {
+        "id": "I7",
+        "name": "Lake Rd & 1st Ave",
+        "type": "Intersection",
+        "x": 150,
+        "y": 200,
+        "extra": {}
+      },
+      {
+        "id": "I8",
+        "name": "Lake Rd & 2nd Ave",
+        "type": "Intersection",
+        "x": 250,
+        "y": 200,
+        "extra": {}
+      },
+      {
+        "id": "I9",
+        "name": "Lake Rd & 3rd Ave",
+        "type": "Intersection",
+        "x": 350,
+        "y": 200,
+        "extra": {}
+      },
+      {
+        "id": "I10",
+        "name": "Hill Rd & 1st Ave",
+        "type": "Intersection",
+        "x": 150,
+        "y": 100,
+        "extra": {}
+      },
+      {
+        "id": "I11",
+        "name": "Hill Rd & 2nd Ave",
+        "type": "Intersection",
+        "x": 250,
+        "y": 100,
+        "extra": {}
+      },
+      {
+        "id": "I12",
+        "name": "Hill Rd & 3rd Ave",
+        "type": "Intersection",
+        "x": 350,
+        "y": 100,
+        "extra": {}
+      },
+      {
+        "id": "I13",
+        "name": "River Rd Junction",
+        "type": "Intersection",
+        "x": 450,
+        "y": 300,
+        "extra": {}
+      },
+      {
+        "id": "I14",
+        "name": "Highway Exit A",
+        "type": "Intersection",
+        "x": 550,
+        "y": 250,
+        "extra": {}
+      },
+      {
+        "id": "I15",
+        "name": "Highway Exit B",
+        "type": "Intersection",
+        "x": 550,
+        "y": 450,
+        "extra": {}
+      },
+      {
+        "id": "I16",
+        "name": "Elm St Crossing",
+        "type": "Intersection",
+        "x": 450,
+        "y": 450,
+        "extra": {}
+      },
+      {
+        "id": "T1",
+        "name": "Signal: Main/Park",
+        "type": "TrafficSignal",
+        "x": 200,
+        "y": 350,
+        "extra": {}
+      },
+      {
+        "id": "T2",
+        "name": "Signal: Lake/Hill",
+        "type": "TrafficSignal",
+        "x": 200,
+        "y": 150,
+        "extra": {}
+      },
+      {
+        "id": "E1",
+        "name": "Accident Zone North",
+        "type": "EmergencyZone",
+        "x": 300,
+        "y": 150,
+        "extra": {}
+      },
+      {
+        "id": "R1",
+        "name": "School Zone",
+        "type": "RestrictedZone",
+        "x": 450,
+        "y": 200,
+        "extra": {}
+      },
+      {
+        "id": "R2",
+        "name": "Pedestrian Mall",
+        "type": "RestrictedZone",
+        "x": 600,
+        "y": 400,
+        "extra": {}
+      },
+      {
+        "id": "N1",
+        "name": "Construction Site",
+        "type": "NoEntryZone",
+        "x": 500,
+        "y": 450,
+        "extra": {}
+      }
+    ],
+    "edges": [
+      {
+        "source": "A",
+        "destination": "I1",
+        "distance": 3.0,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "A",
+        "destination": "I4",
+        "distance": 2.5,
+        "travel_time": 0.04,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": true
+      },
+      {
+        "source": "H1",
+        "destination": "I14",
+        "distance": 3.5,
+        "travel_time": 0.06,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "H1",
+        "destination": "I11",
+        "distance": 8.0,
+        "travel_time": 0.15,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "H2",
+        "destination": "I14",
+        "distance": 5.0,
+        "travel_time": 0.09,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "H2",
+        "destination": "I15",
+        "distance": 5.0,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "H2",
+        "destination": "R2",
+        "distance": 3.0,
+        "travel_time": 0.07,
+        "traffic_level": 3,
+        "road_condition": 0.5,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "H3",
+        "destination": "I12",
+        "distance": 2.5,
+        "travel_time": 0.06,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "H3",
+        "destination": "E1",
+        "distance": 4.0,
+        "travel_time": 0.1,
+        "traffic_level": 1,
+        "road_condition": 0.7,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "H3",
+        "destination": "I6",
+        "distance": 4.0,
+        "travel_time": 0.06,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": true
+      },
+      {
+        "source": "H4",
+        "destination": "I15",
+        "distance": 4.5,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I1",
+        "destination": "A",
+        "distance": 3.0,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I1",
+        "destination": "I2",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I1",
+        "destination": "I4",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I1",
+        "destination": "T1",
+        "distance": 1.5,
+        "travel_time": 0.05,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I2",
+        "destination": "I1",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I2",
+        "destination": "I3",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 2,
+        "road_condition": 0.9,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I2",
+        "destination": "I5",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I3",
+        "destination": "I2",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 2,
+        "road_condition": 0.9,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I3",
+        "destination": "I16",
+        "distance": 4.0,
+        "travel_time": 0.1,
+        "traffic_level": 3,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I3",
+        "destination": "I6",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 2,
+        "road_condition": 0.9,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I3",
+        "destination": "I13",
+        "distance": 3.0,
+        "travel_time": 0.05,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": true
+      },
+      {
+        "source": "I4",
+        "destination": "I5",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I4",
+        "destination": "I1",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I4",
+        "destination": "I7",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I4",
+        "destination": "A",
+        "distance": 2.5,
+        "travel_time": 0.04,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": true
+      },
+      {
+        "source": "I5",
+        "destination": "I4",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I5",
+        "destination": "I6",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I5",
+        "destination": "I2",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I5",
+        "destination": "I8",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I5",
+        "destination": "T1",
+        "distance": 1.5,
+        "travel_time": 0.05,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I6",
+        "destination": "I5",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I6",
+        "destination": "I13",
+        "distance": 4.0,
+        "travel_time": 0.1,
+        "traffic_level": 2,
+        "road_condition": 0.8,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I6",
+        "destination": "I3",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 2,
+        "road_condition": 0.9,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I6",
+        "destination": "I9",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 0.8,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I6",
+        "destination": "H3",
+        "distance": 4.0,
+        "travel_time": 0.06,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": true
+      },
+      {
+        "source": "I7",
+        "destination": "I8",
+        "distance": 3.0,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I7",
+        "destination": "I4",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I7",
+        "destination": "I10",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I7",
+        "destination": "T2",
+        "distance": 1.5,
+        "travel_time": 0.04,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I8",
+        "destination": "I7",
+        "distance": 3.0,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I8",
+        "destination": "I9",
+        "distance": 3.0,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 0.9,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I8",
+        "destination": "I5",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I8",
+        "destination": "I11",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I9",
+        "destination": "I8",
+        "distance": 3.0,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 0.9,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I9",
+        "destination": "E1",
+        "distance": 2.5,
+        "travel_time": 0.06,
+        "traffic_level": 1,
+        "road_condition": 0.7,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I9",
+        "destination": "I6",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 0.8,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I9",
+        "destination": "I12",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I10",
+        "destination": "I11",
+        "distance": 3.0,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I10",
+        "destination": "I7",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I10",
+        "destination": "T2",
+        "distance": 1.5,
+        "travel_time": 0.04,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I11",
+        "destination": "I10",
+        "distance": 3.0,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I11",
+        "destination": "I12",
+        "distance": 3.0,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I11",
+        "destination": "I8",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I11",
+        "destination": "H1",
+        "distance": 8.0,
+        "travel_time": 0.15,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I12",
+        "destination": "I11",
+        "distance": 3.0,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I12",
+        "destination": "H3",
+        "distance": 2.5,
+        "travel_time": 0.06,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I12",
+        "destination": "I9",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I13",
+        "destination": "I6",
+        "distance": 4.0,
+        "travel_time": 0.1,
+        "traffic_level": 2,
+        "road_condition": 0.8,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I13",
+        "destination": "I14",
+        "distance": 4.5,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I13",
+        "destination": "I16",
+        "distance": 5.0,
+        "travel_time": 0.12,
+        "traffic_level": 3,
+        "road_condition": 0.9,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I13",
+        "destination": "R1",
+        "distance": 3.0,
+        "travel_time": 0.08,
+        "traffic_level": 2,
+        "road_condition": 0.6,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I13",
+        "destination": "I9",
+        "distance": 3.5,
+        "travel_time": 0.07,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": true,
+        "priority_lane": false
+      },
+      {
+        "source": "I13",
+        "destination": "I3",
+        "distance": 3.0,
+        "travel_time": 0.05,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": true
+      },
+      {
+        "source": "I14",
+        "destination": "I13",
+        "distance": 4.5,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I14",
+        "destination": "H1",
+        "distance": 3.5,
+        "travel_time": 0.06,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I14",
+        "destination": "H2",
+        "distance": 5.0,
+        "travel_time": 0.09,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I14",
+        "destination": "R1",
+        "distance": 3.0,
+        "travel_time": 0.08,
+        "traffic_level": 2,
+        "road_condition": 0.6,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I15",
+        "destination": "I16",
+        "distance": 4.0,
+        "travel_time": 0.08,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I15",
+        "destination": "H2",
+        "distance": 5.0,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I15",
+        "destination": "H4",
+        "distance": 4.5,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I15",
+        "destination": "R2",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 3,
+        "road_condition": 0.5,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I16",
+        "destination": "I3",
+        "distance": 4.0,
+        "travel_time": 0.1,
+        "traffic_level": 3,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I16",
+        "destination": "I15",
+        "distance": 4.0,
+        "travel_time": 0.08,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I16",
+        "destination": "I13",
+        "distance": 5.0,
+        "travel_time": 0.12,
+        "traffic_level": 3,
+        "road_condition": 0.9,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "T1",
+        "destination": "I1",
+        "distance": 1.5,
+        "travel_time": 0.05,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "T1",
+        "destination": "I5",
+        "distance": 1.5,
+        "travel_time": 0.05,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "T2",
+        "destination": "I7",
+        "distance": 1.5,
+        "travel_time": 0.04,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "T2",
+        "destination": "I10",
+        "distance": 1.5,
+        "travel_time": 0.04,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "E1",
+        "destination": "I9",
+        "distance": 2.5,
+        "travel_time": 0.06,
+        "traffic_level": 1,
+        "road_condition": 0.7,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "E1",
+        "destination": "H3",
+        "distance": 4.0,
+        "travel_time": 0.1,
+        "traffic_level": 1,
+        "road_condition": 0.7,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "R1",
+        "destination": "I13",
+        "distance": 3.0,
+        "travel_time": 0.08,
+        "traffic_level": 2,
+        "road_condition": 0.6,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "R1",
+        "destination": "I14",
+        "distance": 3.0,
+        "travel_time": 0.08,
+        "traffic_level": 2,
+        "road_condition": 0.6,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "R2",
+        "destination": "I15",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 3,
+        "road_condition": 0.5,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "R2",
+        "destination": "H2",
+        "distance": 3.0,
+        "travel_time": 0.07,
+        "traffic_level": 3,
+        "road_condition": 0.5,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      }
+    ]
+  },
+  {
+    "name": "Saved Map #1",
+    "timestamp": 1780903228.9547453,
+    "nodes": [
+      {
+        "id": "A",
+        "name": "Ambulance Base",
+        "type": "Ambulance",
+        "x": 50,
+        "y": 400,
+        "extra": {}
+      },
+      {
+        "id": "H1",
+        "name": "City General Hospital",
+        "type": "Hospital",
+        "x": 500,
+        "y": 100,
+        "extra": {
+          "beds": 120,
+          "icu": 20,
+          "emergency": true,
+          "specialty": "General"
+        }
+      },
+      {
+        "id": "H2",
+        "name": "Heart Care Center",
+        "type": "Hospital",
+        "x": 700,
+        "y": 350,
+        "extra": {
+          "beds": 80,
+          "icu": 15,
+          "emergency": true,
+          "specialty": "Cardiology"
+        }
+      },
+      {
+        "id": "H3",
+        "name": "Trauma Center",
+        "type": "Hospital",
+        "x": 300,
+        "y": 50,
+        "extra": {
+          "beds": 60,
+          "icu": 25,
+          "emergency": true,
+          "specialty": "Trauma"
+        }
+      },
+      {
+        "id": "H4",
+        "name": "Children's Hospital",
+        "type": "Hospital",
+        "x": 650,
+        "y": 500,
+        "extra": {
+          "beds": 90,
+          "icu": 10,
+          "emergency": true,
+          "specialty": "Pediatrics"
+        }
+      },
+      {
+        "id": "I1",
+        "name": "Main St & 1st Ave",
+        "type": "Intersection",
+        "x": 150,
+        "y": 400,
+        "extra": {}
+      },
+      {
+        "id": "I2",
+        "name": "Main St & 2nd Ave",
+        "type": "Intersection",
+        "x": 250,
+        "y": 400,
+        "extra": {}
+      },
+      {
+        "id": "I3",
+        "name": "Main St & 3rd Ave",
+        "type": "Intersection",
+        "x": 350,
+        "y": 400,
+        "extra": {}
+      },
+      {
+        "id": "I4",
+        "name": "Park Rd & 1st Ave",
+        "type": "Intersection",
+        "x": 150,
+        "y": 300,
+        "extra": {}
+      },
+      {
+        "id": "I5",
+        "name": "Park Rd & 2nd Ave",
+        "type": "Intersection",
+        "x": 250,
+        "y": 300,
+        "extra": {}
+      },
+      {
+        "id": "I6",
+        "name": "Park Rd & 3rd Ave",
+        "type": "Intersection",
+        "x": 350,
+        "y": 300,
+        "extra": {}
+      },
+      {
+        "id": "I7",
+        "name": "Lake Rd & 1st Ave",
+        "type": "Intersection",
+        "x": 150,
+        "y": 200,
+        "extra": {}
+      },
+      {
+        "id": "I8",
+        "name": "Lake Rd & 2nd Ave",
+        "type": "Intersection",
+        "x": 250,
+        "y": 200,
+        "extra": {}
+      },
+      {
+        "id": "I9",
+        "name": "Lake Rd & 3rd Ave",
+        "type": "Intersection",
+        "x": 350,
+        "y": 200,
+        "extra": {}
+      },
+      {
+        "id": "I10",
+        "name": "Hill Rd & 1st Ave",
+        "type": "Intersection",
+        "x": 150,
+        "y": 100,
+        "extra": {}
+      },
+      {
+        "id": "I11",
+        "name": "Hill Rd & 2nd Ave",
+        "type": "Intersection",
+        "x": 250,
+        "y": 100,
+        "extra": {}
+      },
+      {
+        "id": "I12",
+        "name": "Hill Rd & 3rd Ave",
+        "type": "Intersection",
+        "x": 350,
+        "y": 100,
+        "extra": {}
+      },
+      {
+        "id": "I13",
+        "name": "River Rd Junction",
+        "type": "Intersection",
+        "x": 450,
+        "y": 300,
+        "extra": {}
+      },
+      {
+        "id": "I14",
+        "name": "Highway Exit A",
+        "type": "Intersection",
+        "x": 550,
+        "y": 250,
+        "extra": {}
+      },
+      {
+        "id": "I15",
+        "name": "Highway Exit B",
+        "type": "Intersection",
+        "x": 550,
+        "y": 450,
+        "extra": {}
+      },
+      {
+        "id": "I16",
+        "name": "Elm St Crossing",
+        "type": "Intersection",
+        "x": 450,
+        "y": 450,
+        "extra": {}
+      },
+      {
+        "id": "T1",
+        "name": "Signal: Main/Park",
+        "type": "TrafficSignal",
+        "x": 200,
+        "y": 350,
+        "extra": {}
+      },
+      {
+        "id": "T2",
+        "name": "Signal: Lake/Hill",
+        "type": "TrafficSignal",
+        "x": 200,
+        "y": 150,
+        "extra": {}
+      },
+      {
+        "id": "E1",
+        "name": "Accident Zone North",
+        "type": "EmergencyZone",
+        "x": 300,
+        "y": 150,
+        "extra": {}
+      },
+      {
+        "id": "R1",
+        "name": "School Zone",
+        "type": "RestrictedZone",
+        "x": 450,
+        "y": 200,
+        "extra": {}
+      },
+      {
+        "id": "R2",
+        "name": "Pedestrian Mall",
+        "type": "RestrictedZone",
+        "x": 600,
+        "y": 400,
+        "extra": {}
+      },
+      {
+        "id": "N1",
+        "name": "Construction Site",
+        "type": "NoEntryZone",
+        "x": 500,
+        "y": 450,
+        "extra": {}
+      }
+    ],
+    "edges": [
+      {
+        "source": "A",
+        "destination": "I1",
+        "distance": 3.0,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "A",
+        "destination": "I4",
+        "distance": 2.5,
+        "travel_time": 0.04,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": true
+      },
+      {
+        "source": "H1",
+        "destination": "I14",
+        "distance": 3.5,
+        "travel_time": 0.06,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "H1",
+        "destination": "I11",
+        "distance": 8.0,
+        "travel_time": 0.15,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "H2",
+        "destination": "I14",
+        "distance": 5.0,
+        "travel_time": 0.09,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "H2",
+        "destination": "I15",
+        "distance": 5.0,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "H2",
+        "destination": "R2",
+        "distance": 3.0,
+        "travel_time": 0.07,
+        "traffic_level": 3,
+        "road_condition": 0.5,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "H3",
+        "destination": "I12",
+        "distance": 2.5,
+        "travel_time": 0.06,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "H3",
+        "destination": "E1",
+        "distance": 4.0,
+        "travel_time": 0.1,
+        "traffic_level": 1,
+        "road_condition": 0.7,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "H3",
+        "destination": "I6",
+        "distance": 4.0,
+        "travel_time": 0.06,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": true
+      },
+      {
+        "source": "H4",
+        "destination": "I15",
+        "distance": 4.5,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I1",
+        "destination": "A",
+        "distance": 3.0,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I1",
+        "destination": "I2",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I1",
+        "destination": "I4",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I1",
+        "destination": "T1",
+        "distance": 1.5,
+        "travel_time": 0.05,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I2",
+        "destination": "I1",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I2",
+        "destination": "I3",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 2,
+        "road_condition": 0.9,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I2",
+        "destination": "I5",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I3",
+        "destination": "I2",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 2,
+        "road_condition": 0.9,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I3",
+        "destination": "I16",
+        "distance": 4.0,
+        "travel_time": 0.1,
+        "traffic_level": 3,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I3",
+        "destination": "I6",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 2,
+        "road_condition": 0.9,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I3",
+        "destination": "I13",
+        "distance": 3.0,
+        "travel_time": 0.05,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": true
+      },
+      {
+        "source": "I4",
+        "destination": "A",
+        "distance": 2.5,
+        "travel_time": 0.04,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": true
+      },
+      {
+        "source": "I4",
+        "destination": "I1",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I4",
+        "destination": "I5",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I4",
+        "destination": "I7",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I5",
+        "destination": "I2",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I5",
+        "destination": "I4",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I5",
+        "destination": "I6",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I5",
+        "destination": "I8",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I5",
+        "destination": "T1",
+        "distance": 1.5,
+        "travel_time": 0.05,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I6",
+        "destination": "H3",
+        "distance": 4.0,
+        "travel_time": 0.06,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": true
+      },
+      {
+        "source": "I6",
+        "destination": "I3",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 2,
+        "road_condition": 0.9,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I6",
+        "destination": "I5",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I6",
+        "destination": "I13",
+        "distance": 4.0,
+        "travel_time": 0.1,
+        "traffic_level": 2,
+        "road_condition": 0.8,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I6",
+        "destination": "I9",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 0.8,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I7",
+        "destination": "I4",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I7",
+        "destination": "I8",
+        "distance": 3.0,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I7",
+        "destination": "I10",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I7",
+        "destination": "T2",
+        "distance": 1.5,
+        "travel_time": 0.04,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I8",
+        "destination": "I5",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I8",
+        "destination": "I7",
+        "distance": 3.0,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I8",
+        "destination": "I9",
+        "distance": 3.0,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 0.9,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I8",
+        "destination": "I11",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I9",
+        "destination": "I6",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 0.8,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I9",
+        "destination": "I8",
+        "distance": 3.0,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 0.9,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I9",
+        "destination": "E1",
+        "distance": 2.5,
+        "travel_time": 0.06,
+        "traffic_level": 1,
+        "road_condition": 0.7,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I9",
+        "destination": "I12",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I10",
+        "destination": "I7",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I10",
+        "destination": "I11",
+        "distance": 3.0,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I10",
+        "destination": "T2",
+        "distance": 1.5,
+        "travel_time": 0.04,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I11",
+        "destination": "H1",
+        "distance": 8.0,
+        "travel_time": 0.15,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I11",
+        "destination": "I8",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I11",
+        "destination": "I10",
+        "distance": 3.0,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I11",
+        "destination": "I12",
+        "distance": 3.0,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I12",
+        "destination": "H3",
+        "distance": 2.5,
+        "travel_time": 0.06,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I12",
+        "destination": "I9",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I12",
+        "destination": "I11",
+        "distance": 3.0,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I13",
+        "destination": "I3",
+        "distance": 3.0,
+        "travel_time": 0.05,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": true
+      },
+      {
+        "source": "I13",
+        "destination": "I6",
+        "distance": 4.0,
+        "travel_time": 0.1,
+        "traffic_level": 2,
+        "road_condition": 0.8,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I13",
+        "destination": "I14",
+        "distance": 4.5,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I13",
+        "destination": "I16",
+        "distance": 5.0,
+        "travel_time": 0.12,
+        "traffic_level": 3,
+        "road_condition": 0.9,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I13",
+        "destination": "R1",
+        "distance": 3.0,
+        "travel_time": 0.08,
+        "traffic_level": 2,
+        "road_condition": 0.6,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I13",
+        "destination": "I9",
+        "distance": 3.5,
+        "travel_time": 0.07,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": true,
+        "priority_lane": false
+      },
+      {
+        "source": "I14",
+        "destination": "H1",
+        "distance": 3.5,
+        "travel_time": 0.06,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I14",
+        "destination": "H2",
+        "distance": 5.0,
+        "travel_time": 0.09,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I14",
+        "destination": "I13",
+        "distance": 4.5,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I14",
+        "destination": "R1",
+        "distance": 3.0,
+        "travel_time": 0.08,
+        "traffic_level": 2,
+        "road_condition": 0.6,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I15",
+        "destination": "H2",
+        "distance": 5.0,
+        "travel_time": 0.09,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I15",
+        "destination": "H4",
+        "distance": 4.5,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I15",
+        "destination": "I16",
+        "distance": 4.0,
+        "travel_time": 0.08,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I15",
+        "destination": "R2",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 3,
+        "road_condition": 0.5,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I16",
+        "destination": "I3",
+        "distance": 4.0,
+        "travel_time": 0.1,
+        "traffic_level": 3,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I16",
+        "destination": "I13",
+        "distance": 5.0,
+        "travel_time": 0.12,
+        "traffic_level": 3,
+        "road_condition": 0.9,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I16",
+        "destination": "I15",
+        "distance": 4.0,
+        "travel_time": 0.08,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "T1",
+        "destination": "I1",
+        "distance": 1.5,
+        "travel_time": 0.05,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "T1",
+        "destination": "I5",
+        "distance": 1.5,
+        "travel_time": 0.05,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "T2",
+        "destination": "I7",
+        "distance": 1.5,
+        "travel_time": 0.04,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "T2",
+        "destination": "I10",
+        "distance": 1.5,
+        "travel_time": 0.04,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "E1",
+        "destination": "H3",
+        "distance": 4.0,
+        "travel_time": 0.1,
+        "traffic_level": 1,
+        "road_condition": 0.7,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "E1",
+        "destination": "I9",
+        "distance": 2.5,
+        "travel_time": 0.06,
+        "traffic_level": 1,
+        "road_condition": 0.7,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "R1",
+        "destination": "I13",
+        "distance": 3.0,
+        "travel_time": 0.08,
+        "traffic_level": 2,
+        "road_condition": 0.6,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "R1",
+        "destination": "I14",
+        "distance": 3.0,
+        "travel_time": 0.08,
+        "traffic_level": 2,
+        "road_condition": 0.6,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "R2",
+        "destination": "H2",
+        "distance": 3.0,
+        "travel_time": 0.07,
+        "traffic_level": 3,
+        "road_condition": 0.5,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "R2",
+        "destination": "I15",
+        "distance": 3.5,
+        "travel_time": 0.09,
+        "traffic_level": 3,
+        "road_condition": 0.5,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      }
+    ]
+  },
+  {
+    "name": "Random Map #9739",
+    "timestamp": 1780903232.5302243,
+    "nodes": [
+      {
+        "id": "I1",
+        "name": "Holly St & 6th Ave",
+        "type": "Intersection",
+        "x": 85,
+        "y": 74,
+        "extra": {}
+      },
+      {
+        "id": "I2",
+        "name": "Magnolia St & 8th Ave",
+        "type": "Intersection",
+        "x": 196,
+        "y": 91,
+        "extra": {}
+      },
+      {
+        "id": "I3",
+        "name": "Holly St & 2nd Ave",
+        "type": "Intersection",
+        "x": 338,
+        "y": 97,
+        "extra": {}
+      },
+      {
+        "id": "I4",
+        "name": "Elm St & 5th Ave",
+        "type": "Intersection",
+        "x": 453,
+        "y": 80,
+        "extra": {}
+      },
+      {
+        "id": "I5",
+        "name": "Poplar St & 1st Ave",
+        "type": "Intersection",
+        "x": 96,
+        "y": 187,
+        "extra": {}
+      },
+      {
+        "id": "I6",
+        "name": "Cherry St & 1st Ave",
+        "type": "Intersection",
+        "x": 201,
+        "y": 196,
+        "extra": {}
+      },
+      {
+        "id": "I7",
+        "name": "Magnolia St & 1st Ave",
+        "type": "Intersection",
+        "x": 319,
+        "y": 186,
+        "extra": {}
+      },
+      {
+        "id": "I8",
+        "name": "Hemlock St & 7th Ave",
+        "type": "Intersection",
+        "x": 443,
+        "y": 164,
+        "extra": {}
+      },
+      {
+        "id": "I9",
+        "name": "Holly St & 7th Ave",
+        "type": "Intersection",
+        "x": 77,
+        "y": 291,
+        "extra": {}
+      },
+      {
+        "id": "I10",
+        "name": "Sycamore St & 8th Ave",
+        "type": "Intersection",
+        "x": 184,
+        "y": 261,
+        "extra": {}
+      },
+      {
+        "id": "I11",
+        "name": "Maple St & 4th Ave",
+        "type": "Intersection",
+        "x": 322,
+        "y": 267,
+        "extra": {}
+      },
+      {
+        "id": "I12",
+        "name": "Sycamore St & 6th Ave",
+        "type": "Intersection",
+        "x": 457,
+        "y": 283,
+        "extra": {}
+      },
+      {
+        "id": "I13",
+        "name": "Cypress St & 7th Ave",
+        "type": "Intersection",
+        "x": 97,
+        "y": 380,
+        "extra": {}
+      },
+      {
+        "id": "I14",
+        "name": "Birch St & 7th Ave",
+        "type": "Intersection",
+        "x": 200,
+        "y": 377,
+        "extra": {}
+      },
+      {
+        "id": "I15",
+        "name": "Ash St & 8th Ave",
+        "type": "Intersection",
+        "x": 319,
+        "y": 383,
+        "extra": {}
+      },
+      {
+        "id": "I16",
+        "name": "Cedar St & 3rd Ave",
+        "type": "Intersection",
+        "x": 421,
+        "y": 393,
+        "extra": {}
+      },
+      {
+        "id": "H1",
+        "name": "Apollo Hospital",
+        "type": "Hospital",
+        "x": 253,
+        "y": 240,
+        "extra": {
+          "beds": 91,
+          "icu": 5,
+          "emergency": true,
+          "specialty": "Neurology"
+        }
+      },
+      {
+        "id": "H2",
+        "name": "City General Hospital",
+        "type": "Hospital",
+        "x": 522,
+        "y": 267,
+        "extra": {
+          "beds": 80,
+          "icu": 12,
+          "emergency": true,
+          "specialty": "Pediatrics"
+        }
+      },
+      {
+        "id": "H3",
+        "name": "Trauma Center",
+        "type": "Hospital",
+        "x": 503,
+        "y": 85,
+        "extra": {
+          "beds": 127,
+          "icu": 10,
+          "emergency": true,
+          "specialty": "Trauma"
+        }
+      },
+      {
+        "id": "H4",
+        "name": "Regional Medical Center",
+        "type": "Hospital",
+        "x": 120,
+        "y": 90,
+        "extra": {
+          "beds": 138,
+          "icu": 11,
+          "emergency": true,
+          "specialty": "Orthopedics"
+        }
+      },
+      {
+        "id": "A",
+        "name": "Ambulance Base",
+        "type": "Ambulance",
+        "x": 146,
+        "y": 254,
+        "extra": {}
+      },
+      {
+        "id": "T1",
+        "name": "Signal 1",
+        "type": "TrafficSignal",
+        "x": 207,
+        "y": 169,
+        "extra": {}
+      },
+      {
+        "id": "T2",
+        "name": "Signal 2",
+        "type": "TrafficSignal",
+        "x": 125,
+        "y": 341,
+        "extra": {}
+      },
+      {
+        "id": "E1",
+        "name": "Emergency Zone 1",
+        "type": "EmergencyZone",
+        "x": 70,
+        "y": 170,
+        "extra": {}
+      }
+    ],
+    "edges": [
+      {
+        "source": "I1",
+        "destination": "I2",
+        "distance": 2.3,
+        "travel_time": 0.056,
+        "traffic_level": 1,
+        "road_condition": 0.92,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I1",
+        "destination": "I5",
+        "distance": 2.7,
+        "travel_time": 0.063,
+        "traffic_level": 1,
+        "road_condition": 0.76,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I1",
+        "destination": "H4",
+        "distance": 3.9,
+        "travel_time": 0.098,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I1",
+        "destination": "A",
+        "distance": 2.1,
+        "travel_time": 0.042,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": true
+      },
+      {
+        "source": "I1",
+        "destination": "T1",
+        "distance": 1.8,
+        "travel_time": 0.045,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I2",
+        "destination": "I1",
+        "distance": 2.3,
+        "travel_time": 0.056,
+        "traffic_level": 1,
+        "road_condition": 0.92,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I2",
+        "destination": "I3",
+        "distance": 2.7,
+        "travel_time": 0.078,
+        "traffic_level": 1,
+        "road_condition": 0.71,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I2",
+        "destination": "I6",
+        "distance": 4.4,
+        "travel_time": 0.103,
+        "traffic_level": 3,
+        "road_condition": 0.75,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I2",
+        "destination": "I5",
+        "distance": 4.6,
+        "travel_time": 0.107,
+        "traffic_level": 2,
+        "road_condition": 0.52,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I3",
+        "destination": "I2",
+        "distance": 2.7,
+        "travel_time": 0.078,
+        "traffic_level": 1,
+        "road_condition": 0.71,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I3",
+        "destination": "I4",
+        "distance": 4.1,
+        "travel_time": 0.104,
+        "traffic_level": 3,
+        "road_condition": 0.93,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I3",
+        "destination": "I7",
+        "distance": 3.3,
+        "travel_time": 0.109,
+        "traffic_level": 3,
+        "road_condition": 0.99,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I4",
+        "destination": "I3",
+        "distance": 4.1,
+        "travel_time": 0.104,
+        "traffic_level": 3,
+        "road_condition": 0.93,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I4",
+        "destination": "I8",
+        "distance": 2.9,
+        "travel_time": 0.077,
+        "traffic_level": 3,
+        "road_condition": 0.99,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I4",
+        "destination": "I6",
+        "distance": 9.2,
+        "travel_time": 0.19,
+        "traffic_level": 4,
+        "road_condition": 0.7,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I4",
+        "destination": "H3",
+        "distance": 3.5,
+        "travel_time": 0.087,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I5",
+        "destination": "I1",
+        "distance": 2.7,
+        "travel_time": 0.063,
+        "traffic_level": 1,
+        "road_condition": 0.76,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I5",
+        "destination": "I6",
+        "distance": 4.8,
+        "travel_time": 0.136,
+        "traffic_level": 1,
+        "road_condition": 0.93,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I5",
+        "destination": "I9",
+        "distance": 4.6,
+        "travel_time": 0.121,
+        "traffic_level": 2,
+        "road_condition": 0.99,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I5",
+        "destination": "I2",
+        "distance": 4.6,
+        "travel_time": 0.107,
+        "traffic_level": 2,
+        "road_condition": 0.52,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I5",
+        "destination": "I7",
+        "distance": 7.4,
+        "travel_time": 0.237,
+        "traffic_level": 4,
+        "road_condition": 0.85,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I5",
+        "destination": "I8",
+        "distance": 10.0,
+        "travel_time": 0.247,
+        "traffic_level": 3,
+        "road_condition": 0.94,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I5",
+        "destination": "E1",
+        "distance": 2.5,
+        "travel_time": 0.071,
+        "traffic_level": 1,
+        "road_condition": 0.7,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I6",
+        "destination": "I2",
+        "distance": 4.4,
+        "travel_time": 0.103,
+        "traffic_level": 3,
+        "road_condition": 0.75,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I6",
+        "destination": "I5",
+        "distance": 4.8,
+        "travel_time": 0.136,
+        "traffic_level": 1,
+        "road_condition": 0.93,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I6",
+        "destination": "I7",
+        "distance": 2.9,
+        "travel_time": 0.087,
+        "traffic_level": 2,
+        "road_condition": 0.97,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I6",
+        "destination": "I10",
+        "distance": 4.4,
+        "travel_time": 0.094,
+        "traffic_level": 2,
+        "road_condition": 0.77,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I6",
+        "destination": "I4",
+        "distance": 9.2,
+        "travel_time": 0.19,
+        "traffic_level": 4,
+        "road_condition": 0.7,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I7",
+        "destination": "I3",
+        "distance": 3.3,
+        "travel_time": 0.109,
+        "traffic_level": 3,
+        "road_condition": 0.99,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I7",
+        "destination": "I6",
+        "distance": 2.9,
+        "travel_time": 0.087,
+        "traffic_level": 2,
+        "road_condition": 0.97,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I7",
+        "destination": "I8",
+        "distance": 3.2,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 0.88,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I7",
+        "destination": "I11",
+        "distance": 4.2,
+        "travel_time": 0.111,
+        "traffic_level": 3,
+        "road_condition": 0.96,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I7",
+        "destination": "I5",
+        "distance": 7.4,
+        "travel_time": 0.237,
+        "traffic_level": 4,
+        "road_condition": 0.85,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I8",
+        "destination": "I4",
+        "distance": 2.9,
+        "travel_time": 0.077,
+        "traffic_level": 3,
+        "road_condition": 0.99,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I8",
+        "destination": "I7",
+        "distance": 3.2,
+        "travel_time": 0.08,
+        "traffic_level": 1,
+        "road_condition": 0.88,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I8",
+        "destination": "I12",
+        "distance": 3.0,
+        "travel_time": 0.099,
+        "traffic_level": 1,
+        "road_condition": 0.71,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I8",
+        "destination": "I5",
+        "distance": 10.0,
+        "travel_time": 0.247,
+        "traffic_level": 3,
+        "road_condition": 0.94,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I9",
+        "destination": "I5",
+        "distance": 4.6,
+        "travel_time": 0.121,
+        "traffic_level": 2,
+        "road_condition": 0.99,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I9",
+        "destination": "I10",
+        "distance": 4.2,
+        "travel_time": 0.096,
+        "traffic_level": 1,
+        "road_condition": 0.79,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I9",
+        "destination": "I13",
+        "distance": 4.9,
+        "travel_time": 0.121,
+        "traffic_level": 2,
+        "road_condition": 0.71,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I9",
+        "destination": "T2",
+        "distance": 1.4,
+        "travel_time": 0.035,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I10",
+        "destination": "I6",
+        "distance": 4.4,
+        "travel_time": 0.094,
+        "traffic_level": 2,
+        "road_condition": 0.77,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I10",
+        "destination": "I9",
+        "distance": 4.2,
+        "travel_time": 0.096,
+        "traffic_level": 1,
+        "road_condition": 0.79,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I10",
+        "destination": "I11",
+        "distance": 3.0,
+        "travel_time": 0.076,
+        "traffic_level": 3,
+        "road_condition": 0.97,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I10",
+        "destination": "I14",
+        "distance": 4.6,
+        "travel_time": 0.118,
+        "traffic_level": 1,
+        "road_condition": 0.96,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I10",
+        "destination": "H1",
+        "distance": 2.3,
+        "travel_time": 0.057,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I10",
+        "destination": "A",
+        "distance": 3.9,
+        "travel_time": 0.087,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I11",
+        "destination": "I7",
+        "distance": 4.2,
+        "travel_time": 0.111,
+        "traffic_level": 3,
+        "road_condition": 0.96,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I11",
+        "destination": "I10",
+        "distance": 3.0,
+        "travel_time": 0.076,
+        "traffic_level": 3,
+        "road_condition": 0.97,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I11",
+        "destination": "I12",
+        "distance": 4.6,
+        "travel_time": 0.116,
+        "traffic_level": 3,
+        "road_condition": 0.89,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I11",
+        "destination": "I15",
+        "distance": 2.7,
+        "travel_time": 0.075,
+        "traffic_level": 1,
+        "road_condition": 0.76,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I11",
+        "destination": "T1",
+        "distance": 1.3,
+        "travel_time": 0.033,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I12",
+        "destination": "I8",
+        "distance": 3.0,
+        "travel_time": 0.099,
+        "traffic_level": 1,
+        "road_condition": 0.71,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I12",
+        "destination": "I11",
+        "distance": 4.6,
+        "travel_time": 0.116,
+        "traffic_level": 3,
+        "road_condition": 0.89,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I12",
+        "destination": "I16",
+        "distance": 4.7,
+        "travel_time": 0.144,
+        "traffic_level": 3,
+        "road_condition": 0.82,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I12",
+        "destination": "H2",
+        "distance": 2.8,
+        "travel_time": 0.07,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I13",
+        "destination": "I9",
+        "distance": 4.9,
+        "travel_time": 0.121,
+        "traffic_level": 2,
+        "road_condition": 0.71,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I13",
+        "destination": "I14",
+        "distance": 3.5,
+        "travel_time": 0.105,
+        "traffic_level": 2,
+        "road_condition": 0.81,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I14",
+        "destination": "I10",
+        "distance": 4.6,
+        "travel_time": 0.118,
+        "traffic_level": 1,
+        "road_condition": 0.96,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I14",
+        "destination": "I13",
+        "distance": 3.5,
+        "travel_time": 0.105,
+        "traffic_level": 2,
+        "road_condition": 0.81,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I14",
+        "destination": "I15",
+        "distance": 4.4,
+        "travel_time": 0.093,
+        "traffic_level": 3,
+        "road_condition": 0.82,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I14",
+        "destination": "T2",
+        "distance": 2.2,
+        "travel_time": 0.055,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I15",
+        "destination": "I11",
+        "distance": 2.7,
+        "travel_time": 0.075,
+        "traffic_level": 1,
+        "road_condition": 0.76,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I15",
+        "destination": "I14",
+        "distance": 4.4,
+        "travel_time": 0.093,
+        "traffic_level": 3,
+        "road_condition": 0.82,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I15",
+        "destination": "I16",
+        "distance": 3.5,
+        "travel_time": 0.104,
+        "traffic_level": 1,
+        "road_condition": 0.81,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I16",
+        "destination": "I12",
+        "distance": 4.7,
+        "travel_time": 0.144,
+        "traffic_level": 3,
+        "road_condition": 0.82,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I16",
+        "destination": "I15",
+        "distance": 3.5,
+        "travel_time": 0.104,
+        "traffic_level": 1,
+        "road_condition": 0.81,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "H1",
+        "destination": "I10",
+        "distance": 2.3,
+        "travel_time": 0.057,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "H2",
+        "destination": "I12",
+        "distance": 2.8,
+        "travel_time": 0.07,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "H3",
+        "destination": "I4",
+        "distance": 3.5,
+        "travel_time": 0.087,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "H4",
+        "destination": "I1",
+        "distance": 3.9,
+        "travel_time": 0.098,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "A",
+        "destination": "I10",
+        "distance": 3.9,
+        "travel_time": 0.087,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "A",
+        "destination": "I1",
+        "distance": 2.1,
+        "travel_time": 0.042,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": true
+      },
+      {
+        "source": "T1",
+        "destination": "I11",
+        "distance": 1.3,
+        "travel_time": 0.033,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "T1",
+        "destination": "I1",
+        "distance": 1.8,
+        "travel_time": 0.045,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "T2",
+        "destination": "I9",
+        "distance": 1.4,
+        "travel_time": 0.035,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "T2",
+        "destination": "I14",
+        "distance": 2.2,
+        "travel_time": 0.055,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "E1",
+        "destination": "I5",
+        "distance": 2.5,
+        "travel_time": 0.071,
+        "traffic_level": 1,
+        "road_condition": 0.7,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      }
+    ]
+  },
+  {
+    "name": "Random Map #4120",
+    "timestamp": 1781074758.6315658,
+    "nodes": [
+      {
+        "id": "I1",
+        "name": "Willow St & 7th Ave",
+        "type": "Intersection",
+        "x": 70,
+        "y": 63,
+        "extra": {}
+      },
+      {
+        "id": "I2",
+        "name": "Holly St & 2nd Ave",
+        "type": "Intersection",
+        "x": 198,
+        "y": 66,
+        "extra": {}
+      },
+      {
+        "id": "I3",
+        "name": "Cypress St & 7th Ave",
+        "type": "Intersection",
+        "x": 338,
+        "y": 98,
+        "extra": {}
+      },
+      {
+        "id": "I4",
+        "name": "Holly St & 6th Ave",
+        "type": "Intersection",
+        "x": 445,
+        "y": 86,
+        "extra": {}
+      },
+      {
+        "id": "I5",
+        "name": "Sycamore St & 7th Ave",
+        "type": "Intersection",
+        "x": 94,
+        "y": 174,
+        "extra": {}
+      },
+      {
+        "id": "I6",
+        "name": "Elm St & 6th Ave",
+        "type": "Intersection",
+        "x": 207,
+        "y": 164,
+        "extra": {}
+      },
+      {
+        "id": "I7",
+        "name": "Chestnut St & 8th Ave",
+        "type": "Intersection",
+        "x": 327,
+        "y": 200,
+        "extra": {}
+      },
+      {
+        "id": "I8",
+        "name": "Cherry St & 2nd Ave",
+        "type": "Intersection",
+        "x": 452,
+        "y": 186,
+        "extra": {}
+      },
+      {
+        "id": "I9",
+        "name": "Walnut St & 4th Ave",
+        "type": "Intersection",
+        "x": 97,
+        "y": 271,
+        "extra": {}
+      },
+      {
+        "id": "I10",
+        "name": "Elm St & 1st Ave",
+        "type": "Intersection",
+        "x": 200,
+        "y": 297,
+        "extra": {}
+      },
+      {
+        "id": "I11",
+        "name": "Pine St & 3rd Ave",
+        "type": "Intersection",
+        "x": 316,
+        "y": 300,
+        "extra": {}
+      },
+      {
+        "id": "I12",
+        "name": "Elm St & 8th Ave",
+        "type": "Intersection",
+        "x": 437,
+        "y": 288,
+        "extra": {}
+      },
+      {
+        "id": "I13",
+        "name": "Hemlock St & 2nd Ave",
+        "type": "Intersection",
+        "x": 67,
+        "y": 377,
+        "extra": {}
+      },
+      {
+        "id": "I14",
+        "name": "Chestnut St & 1st Ave",
+        "type": "Intersection",
+        "x": 212,
+        "y": 362,
+        "extra": {}
+      },
+      {
+        "id": "I15",
+        "name": "Ash St & 1st Ave",
+        "type": "Intersection",
+        "x": 337,
+        "y": 374,
+        "extra": {}
+      },
+      {
+        "id": "I16",
+        "name": "Cedar St & 3rd Ave",
+        "type": "Intersection",
+        "x": 428,
+        "y": 370,
+        "extra": {}
+      },
+      {
+        "id": "H1",
+        "name": "City General Hospital",
+        "type": "Hospital",
+        "x": 398,
+        "y": 165,
+        "extra": {
+          "beds": 43,
+          "icu": 22,
+          "emergency": true,
+          "specialty": "Pediatrics"
+        }
+      },
+      {
+        "id": "H2",
+        "name": "Heart Care Center",
+        "type": "Hospital",
+        "x": 133,
+        "y": 89,
+        "extra": {
+          "beds": 104,
+          "icu": 20,
+          "emergency": true,
+          "specialty": "Neurology"
+        }
+      },
+      {
+        "id": "H3",
+        "name": "Emergency Care Unit",
+        "type": "Hospital",
+        "x": 372,
+        "y": 340,
+        "extra": {
+          "beds": 137,
+          "icu": 27,
+          "emergency": true,
+          "specialty": "Neurology"
+        }
+      },
+      {
+        "id": "H4",
+        "name": "University Hospital",
+        "type": "Hospital",
+        "x": 116,
+        "y": 348,
+        "extra": {
+          "beds": 108,
+          "icu": 17,
+          "emergency": true,
+          "specialty": "General"
+        }
+      },
+      {
+        "id": "A",
+        "name": "Ambulance Base",
+        "type": "Ambulance",
+        "x": 34,
+        "y": 290,
+        "extra": {}
+      },
+      {
+        "id": "T1",
+        "name": "Signal 1",
+        "type": "TrafficSignal",
+        "x": 243,
+        "y": 371,
+        "extra": {}
+      },
+      {
+        "id": "T2",
+        "name": "Signal 2",
+        "type": "TrafficSignal",
+        "x": 139,
+        "y": 209,
+        "extra": {}
+      },
+      {
+        "id": "E1",
+        "name": "Emergency Zone 1",
+        "type": "EmergencyZone",
+        "x": 422,
+        "y": 167,
+        "extra": {}
+      }
+    ],
+    "edges": [
+      {
+        "source": "I1",
+        "destination": "I2",
+        "distance": 2.6,
+        "travel_time": 0.082,
+        "traffic_level": 2,
+        "road_condition": 0.75,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I1",
+        "destination": "I5",
+        "distance": 2.1,
+        "travel_time": 0.068,
+        "traffic_level": 3,
+        "road_condition": 0.79,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I1",
+        "destination": "H2",
+        "distance": 4.6,
+        "travel_time": 0.115,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I2",
+        "destination": "I1",
+        "distance": 2.6,
+        "travel_time": 0.082,
+        "traffic_level": 2,
+        "road_condition": 0.75,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I2",
+        "destination": "I3",
+        "distance": 3.6,
+        "travel_time": 0.113,
+        "traffic_level": 3,
+        "road_condition": 0.85,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I2",
+        "destination": "I6",
+        "distance": 4.8,
+        "travel_time": 0.101,
+        "traffic_level": 3,
+        "road_condition": 0.84,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I2",
+        "destination": "T2",
+        "distance": 1.8,
+        "travel_time": 0.045,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I3",
+        "destination": "I2",
+        "distance": 3.6,
+        "travel_time": 0.113,
+        "traffic_level": 3,
+        "road_condition": 0.85,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I3",
+        "destination": "I4",
+        "distance": 4.3,
+        "travel_time": 0.108,
+        "traffic_level": 3,
+        "road_condition": 0.93,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I3",
+        "destination": "I7",
+        "distance": 2.7,
+        "travel_time": 0.082,
+        "traffic_level": 3,
+        "road_condition": 0.71,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I4",
+        "destination": "I3",
+        "distance": 4.3,
+        "travel_time": 0.108,
+        "traffic_level": 3,
+        "road_condition": 0.93,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I4",
+        "destination": "I8",
+        "distance": 2.6,
+        "travel_time": 0.075,
+        "traffic_level": 3,
+        "road_condition": 0.74,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I5",
+        "destination": "I1",
+        "distance": 2.1,
+        "travel_time": 0.068,
+        "traffic_level": 3,
+        "road_condition": 0.79,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I5",
+        "destination": "I6",
+        "distance": 4.3,
+        "travel_time": 0.121,
+        "traffic_level": 1,
+        "road_condition": 0.81,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I5",
+        "destination": "I9",
+        "distance": 3.3,
+        "travel_time": 0.085,
+        "traffic_level": 1,
+        "road_condition": 0.95,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I5",
+        "destination": "I8",
+        "distance": 10.0,
+        "travel_time": 0.295,
+        "traffic_level": 4,
+        "road_condition": 0.65,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I6",
+        "destination": "I2",
+        "distance": 4.8,
+        "travel_time": 0.101,
+        "traffic_level": 3,
+        "road_condition": 0.84,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I6",
+        "destination": "I5",
+        "distance": 4.3,
+        "travel_time": 0.121,
+        "traffic_level": 1,
+        "road_condition": 0.81,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I6",
+        "destination": "I7",
+        "distance": 3.8,
+        "travel_time": 0.083,
+        "traffic_level": 1,
+        "road_condition": 0.83,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I6",
+        "destination": "I10",
+        "distance": 2.4,
+        "travel_time": 0.049,
+        "traffic_level": 3,
+        "road_condition": 0.93,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I7",
+        "destination": "I3",
+        "distance": 2.7,
+        "travel_time": 0.082,
+        "traffic_level": 3,
+        "road_condition": 0.71,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I7",
+        "destination": "I6",
+        "distance": 3.8,
+        "travel_time": 0.083,
+        "traffic_level": 1,
+        "road_condition": 0.83,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I7",
+        "destination": "I8",
+        "distance": 2.4,
+        "travel_time": 0.056,
+        "traffic_level": 1,
+        "road_condition": 0.78,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I7",
+        "destination": "I11",
+        "distance": 4.3,
+        "travel_time": 0.096,
+        "traffic_level": 3,
+        "road_condition": 0.71,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I7",
+        "destination": "I16",
+        "distance": 6.6,
+        "travel_time": 0.143,
+        "traffic_level": 3,
+        "road_condition": 0.71,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I7",
+        "destination": "H1",
+        "distance": 2.4,
+        "travel_time": 0.06,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I8",
+        "destination": "I4",
+        "distance": 2.6,
+        "travel_time": 0.075,
+        "traffic_level": 3,
+        "road_condition": 0.74,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I8",
+        "destination": "I7",
+        "distance": 2.4,
+        "travel_time": 0.056,
+        "traffic_level": 1,
+        "road_condition": 0.78,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I8",
+        "destination": "I12",
+        "distance": 3.7,
+        "travel_time": 0.113,
+        "traffic_level": 1,
+        "road_condition": 0.86,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I8",
+        "destination": "I5",
+        "distance": 10.0,
+        "travel_time": 0.295,
+        "traffic_level": 4,
+        "road_condition": 0.65,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I8",
+        "destination": "A",
+        "distance": 2.6,
+        "travel_time": 0.052,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": true
+      },
+      {
+        "source": "I8",
+        "destination": "E1",
+        "distance": 2.6,
+        "travel_time": 0.074,
+        "traffic_level": 1,
+        "road_condition": 0.7,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I9",
+        "destination": "I5",
+        "distance": 3.3,
+        "travel_time": 0.085,
+        "traffic_level": 1,
+        "road_condition": 0.95,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I9",
+        "destination": "I10",
+        "distance": 4.6,
+        "travel_time": 0.124,
+        "traffic_level": 2,
+        "road_condition": 0.83,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I9",
+        "destination": "I13",
+        "distance": 2.5,
+        "travel_time": 0.065,
+        "traffic_level": 1,
+        "road_condition": 0.9,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I9",
+        "destination": "A",
+        "distance": 3.9,
+        "travel_time": 0.087,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I10",
+        "destination": "I6",
+        "distance": 2.4,
+        "travel_time": 0.049,
+        "traffic_level": 3,
+        "road_condition": 0.93,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I10",
+        "destination": "I9",
+        "distance": 4.6,
+        "travel_time": 0.124,
+        "traffic_level": 2,
+        "road_condition": 0.83,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I10",
+        "destination": "I11",
+        "distance": 4.9,
+        "travel_time": 0.12,
+        "traffic_level": 2,
+        "road_condition": 0.7,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I10",
+        "destination": "I14",
+        "distance": 3.2,
+        "travel_time": 0.093,
+        "traffic_level": 2,
+        "road_condition": 0.72,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I11",
+        "destination": "I7",
+        "distance": 4.3,
+        "travel_time": 0.096,
+        "traffic_level": 3,
+        "road_condition": 0.71,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I11",
+        "destination": "I10",
+        "distance": 4.9,
+        "travel_time": 0.12,
+        "traffic_level": 2,
+        "road_condition": 0.7,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I11",
+        "destination": "I12",
+        "distance": 3.5,
+        "travel_time": 0.083,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I11",
+        "destination": "I15",
+        "distance": 2.2,
+        "travel_time": 0.071,
+        "traffic_level": 1,
+        "road_condition": 0.92,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I12",
+        "destination": "I8",
+        "distance": 3.7,
+        "travel_time": 0.113,
+        "traffic_level": 1,
+        "road_condition": 0.86,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I12",
+        "destination": "I11",
+        "distance": 3.5,
+        "travel_time": 0.083,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I12",
+        "destination": "I16",
+        "distance": 4.7,
+        "travel_time": 0.111,
+        "traffic_level": 1,
+        "road_condition": 0.74,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I13",
+        "destination": "I9",
+        "distance": 2.5,
+        "travel_time": 0.065,
+        "traffic_level": 1,
+        "road_condition": 0.9,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I13",
+        "destination": "I14",
+        "distance": 3.8,
+        "travel_time": 0.095,
+        "traffic_level": 2,
+        "road_condition": 0.71,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I13",
+        "destination": "H4",
+        "distance": 2.3,
+        "travel_time": 0.057,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I13",
+        "destination": "T1",
+        "distance": 1.1,
+        "travel_time": 0.028,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I13",
+        "destination": "T2",
+        "distance": 2.2,
+        "travel_time": 0.055,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I14",
+        "destination": "I10",
+        "distance": 3.2,
+        "travel_time": 0.093,
+        "traffic_level": 2,
+        "road_condition": 0.72,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I14",
+        "destination": "I13",
+        "distance": 3.8,
+        "travel_time": 0.095,
+        "traffic_level": 2,
+        "road_condition": 0.71,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I14",
+        "destination": "I15",
+        "distance": 3.3,
+        "travel_time": 0.092,
+        "traffic_level": 1,
+        "road_condition": 0.99,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I15",
+        "destination": "I11",
+        "distance": 2.2,
+        "travel_time": 0.071,
+        "traffic_level": 1,
+        "road_condition": 0.92,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I15",
+        "destination": "I14",
+        "distance": 3.3,
+        "travel_time": 0.092,
+        "traffic_level": 1,
+        "road_condition": 0.99,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I15",
+        "destination": "I16",
+        "distance": 4.3,
+        "travel_time": 0.116,
+        "traffic_level": 3,
+        "road_condition": 0.8,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I15",
+        "destination": "H3",
+        "distance": 2.4,
+        "travel_time": 0.06,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I16",
+        "destination": "I12",
+        "distance": 4.7,
+        "travel_time": 0.111,
+        "traffic_level": 1,
+        "road_condition": 0.74,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I16",
+        "destination": "I15",
+        "distance": 4.3,
+        "travel_time": 0.116,
+        "traffic_level": 3,
+        "road_condition": 0.8,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I16",
+        "destination": "I7",
+        "distance": 6.6,
+        "travel_time": 0.143,
+        "traffic_level": 3,
+        "road_condition": 0.71,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I16",
+        "destination": "T1",
+        "distance": 2.2,
+        "travel_time": 0.055,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "H1",
+        "destination": "I7",
+        "distance": 2.4,
+        "travel_time": 0.06,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "H2",
+        "destination": "I1",
+        "distance": 4.6,
+        "travel_time": 0.115,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "H3",
+        "destination": "I15",
+        "distance": 2.4,
+        "travel_time": 0.06,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "H4",
+        "destination": "I13",
+        "distance": 2.3,
+        "travel_time": 0.057,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "A",
+        "destination": "I9",
+        "distance": 3.9,
+        "travel_time": 0.087,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "A",
+        "destination": "I8",
+        "distance": 2.6,
+        "travel_time": 0.052,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": true
+      },
+      {
+        "source": "T1",
+        "destination": "I16",
+        "distance": 2.2,
+        "travel_time": 0.055,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "T1",
+        "destination": "I13",
+        "distance": 1.1,
+        "travel_time": 0.028,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "T2",
+        "destination": "I2",
+        "distance": 1.8,
+        "travel_time": 0.045,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "T2",
+        "destination": "I13",
+        "distance": 2.2,
+        "travel_time": 0.055,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "E1",
+        "destination": "I8",
+        "distance": 2.6,
+        "travel_time": 0.074,
+        "traffic_level": 1,
+        "road_condition": 0.7,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      }
+    ]
+  },
+  {
+    "name": "Random Map #2600",
+    "timestamp": 1781160586.2660255,
+    "nodes": [
+      {
+        "id": "I1",
+        "name": "Ash St & 5th Ave",
+        "type": "Intersection",
+        "x": 67,
+        "y": 100,
+        "extra": {}
+      },
+      {
+        "id": "I2",
+        "name": "Poplar St & 8th Ave",
+        "type": "Intersection",
+        "x": 182,
+        "y": 84,
+        "extra": {}
+      },
+      {
+        "id": "I3",
+        "name": "Holly St & 6th Ave",
+        "type": "Intersection",
+        "x": 328,
+        "y": 63,
+        "extra": {}
+      },
+      {
+        "id": "I4",
+        "name": "Walnut St & 6th Ave",
+        "type": "Intersection",
+        "x": 424,
+        "y": 90,
+        "extra": {}
+      },
+      {
+        "id": "I5",
+        "name": "Sycamore St & 5th Ave",
+        "type": "Intersection",
+        "x": 72,
+        "y": 182,
+        "extra": {}
+      },
+      {
+        "id": "I6",
+        "name": "Chestnut St & 7th Ave",
+        "type": "Intersection",
+        "x": 207,
+        "y": 195,
+        "extra": {}
+      },
+      {
+        "id": "I7",
+        "name": "Spruce St & 8th Ave",
+        "type": "Intersection",
+        "x": 339,
+        "y": 179,
+        "extra": {}
+      },
+      {
+        "id": "I8",
+        "name": "Maple St & 4th Ave",
+        "type": "Intersection",
+        "x": 447,
+        "y": 167,
+        "extra": {}
+      },
+      {
+        "id": "I9",
+        "name": "Holly St & 3rd Ave",
+        "type": "Intersection",
+        "x": 82,
+        "y": 285,
+        "extra": {}
+      },
+      {
+        "id": "I10",
+        "name": "Magnolia St & 1st Ave",
+        "type": "Intersection",
+        "x": 219,
+        "y": 266,
+        "extra": {}
+      },
+      {
+        "id": "I11",
+        "name": "Spruce St & 3rd Ave",
+        "type": "Intersection",
+        "x": 302,
+        "y": 277,
+        "extra": {}
+      },
+      {
+        "id": "I12",
+        "name": "Birch St & 2nd Ave",
+        "type": "Intersection",
+        "x": 438,
+        "y": 269,
+        "extra": {}
+      },
+      {
+        "id": "I13",
+        "name": "Cedar St & 2nd Ave",
+        "type": "Intersection",
+        "x": 66,
+        "y": 393,
+        "extra": {}
+      },
+      {
+        "id": "I14",
+        "name": "Cherry St & 6th Ave",
+        "type": "Intersection",
+        "x": 215,
+        "y": 389,
+        "extra": {}
+      },
+      {
+        "id": "I15",
+        "name": "Chestnut St & 1st Ave",
+        "type": "Intersection",
+        "x": 302,
+        "y": 392,
+        "extra": {}
+      },
+      {
+        "id": "I16",
+        "name": "Poplar St & 3rd Ave",
+        "type": "Intersection",
+        "x": 433,
+        "y": 391,
+        "extra": {}
+      },
+      {
+        "id": "H1",
+        "name": "Metro Health Clinic",
+        "type": "Hospital",
+        "x": 277,
+        "y": 305,
+        "extra": {
+          "beds": 105,
+          "icu": 9,
+          "emergency": true,
+          "specialty": "Oncology"
+        }
+      },
+      {
+        "id": "H2",
+        "name": "City General Hospital",
+        "type": "Hospital",
+        "x": 278,
+        "y": 373,
+        "extra": {
+          "beds": 84,
+          "icu": 14,
+          "emergency": true,
+          "specialty": "Pediatrics"
+        }
+      },
+      {
+        "id": "H3",
+        "name": "Apollo Hospital",
+        "type": "Hospital",
+        "x": 401,
+        "y": 58,
+        "extra": {
+          "beds": 104,
+          "icu": 24,
+          "emergency": true,
+          "specialty": "General"
+        }
+      },
+      {
+        "id": "H4",
+        "name": "Sunrise Medical Center",
+        "type": "Hospital",
+        "x": 369,
+        "y": 269,
+        "extra": {
+          "beds": 99,
+          "icu": 29,
+          "emergency": true,
+          "specialty": "Pediatrics"
+        }
+      },
+      {
+        "id": "A",
+        "name": "Ambulance Base",
+        "type": "Ambulance",
+        "x": 376,
+        "y": 380,
+        "extra": {}
+      },
+      {
+        "id": "T1",
+        "name": "Signal 1",
+        "type": "TrafficSignal",
+        "x": 253,
+        "y": 285,
+        "extra": {}
+      },
+      {
+        "id": "T2",
+        "name": "Signal 2",
+        "type": "TrafficSignal",
+        "x": 419,
+        "y": 170,
+        "extra": {}
+      },
+      {
+        "id": "E1",
+        "name": "Emergency Zone 1",
+        "type": "EmergencyZone",
+        "x": 248,
+        "y": 251,
+        "extra": {}
+      }
+    ],
+    "edges": [
+      {
+        "source": "I1",
+        "destination": "I2",
+        "distance": 2.4,
+        "travel_time": 0.073,
+        "traffic_level": 3,
+        "road_condition": 0.87,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I1",
+        "destination": "I5",
+        "distance": 4.4,
+        "travel_time": 0.102,
+        "traffic_level": 1,
+        "road_condition": 0.96,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I2",
+        "destination": "I1",
+        "distance": 2.4,
+        "travel_time": 0.073,
+        "traffic_level": 3,
+        "road_condition": 0.87,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I2",
+        "destination": "I3",
+        "distance": 3.0,
+        "travel_time": 0.073,
+        "traffic_level": 2,
+        "road_condition": 0.7,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I2",
+        "destination": "I6",
+        "distance": 3.6,
+        "travel_time": 0.081,
+        "traffic_level": 1,
+        "road_condition": 0.92,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I2",
+        "destination": "I5",
+        "distance": 4.9,
+        "travel_time": 0.109,
+        "traffic_level": 1,
+        "road_condition": 0.71,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I3",
+        "destination": "I2",
+        "distance": 3.0,
+        "travel_time": 0.073,
+        "traffic_level": 2,
+        "road_condition": 0.7,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I3",
+        "destination": "I4",
+        "distance": 2.8,
+        "travel_time": 0.087,
+        "traffic_level": 2,
+        "road_condition": 0.94,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I3",
+        "destination": "I7",
+        "distance": 2.8,
+        "travel_time": 0.063,
+        "traffic_level": 1,
+        "road_condition": 0.88,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I3",
+        "destination": "H3",
+        "distance": 4.3,
+        "travel_time": 0.107,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I4",
+        "destination": "I3",
+        "distance": 2.8,
+        "travel_time": 0.087,
+        "traffic_level": 2,
+        "road_condition": 0.94,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I4",
+        "destination": "I8",
+        "distance": 4.9,
+        "travel_time": 0.143,
+        "traffic_level": 2,
+        "road_condition": 0.73,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I4",
+        "destination": "T2",
+        "distance": 1.1,
+        "travel_time": 0.028,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I5",
+        "destination": "I1",
+        "distance": 4.4,
+        "travel_time": 0.102,
+        "traffic_level": 1,
+        "road_condition": 0.96,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I5",
+        "destination": "I6",
+        "distance": 4.6,
+        "travel_time": 0.099,
+        "traffic_level": 1,
+        "road_condition": 0.94,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I5",
+        "destination": "I9",
+        "distance": 4.8,
+        "travel_time": 0.102,
+        "traffic_level": 2,
+        "road_condition": 0.88,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I5",
+        "destination": "I2",
+        "distance": 4.9,
+        "travel_time": 0.109,
+        "traffic_level": 1,
+        "road_condition": 0.71,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I6",
+        "destination": "I2",
+        "distance": 3.6,
+        "travel_time": 0.081,
+        "traffic_level": 1,
+        "road_condition": 0.92,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I6",
+        "destination": "I5",
+        "distance": 4.6,
+        "travel_time": 0.099,
+        "traffic_level": 1,
+        "road_condition": 0.94,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I6",
+        "destination": "I7",
+        "distance": 3.8,
+        "travel_time": 0.122,
+        "traffic_level": 3,
+        "road_condition": 0.84,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I6",
+        "destination": "I10",
+        "distance": 2.4,
+        "travel_time": 0.076,
+        "traffic_level": 3,
+        "road_condition": 0.93,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I7",
+        "destination": "I3",
+        "distance": 2.8,
+        "travel_time": 0.063,
+        "traffic_level": 1,
+        "road_condition": 0.88,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I7",
+        "destination": "I6",
+        "distance": 3.8,
+        "travel_time": 0.122,
+        "traffic_level": 3,
+        "road_condition": 0.84,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I7",
+        "destination": "I8",
+        "distance": 4.9,
+        "travel_time": 0.152,
+        "traffic_level": 3,
+        "road_condition": 0.94,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I7",
+        "destination": "I11",
+        "distance": 3.1,
+        "travel_time": 0.068,
+        "traffic_level": 1,
+        "road_condition": 0.76,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I7",
+        "destination": "I15",
+        "distance": 7.2,
+        "travel_time": 0.204,
+        "traffic_level": 1,
+        "road_condition": 0.84,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I8",
+        "destination": "I4",
+        "distance": 4.9,
+        "travel_time": 0.143,
+        "traffic_level": 2,
+        "road_condition": 0.73,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I8",
+        "destination": "I7",
+        "distance": 4.9,
+        "travel_time": 0.152,
+        "traffic_level": 3,
+        "road_condition": 0.94,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I8",
+        "destination": "I12",
+        "distance": 2.2,
+        "travel_time": 0.049,
+        "traffic_level": 3,
+        "road_condition": 0.71,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I8",
+        "destination": "I11",
+        "distance": 6.1,
+        "travel_time": 0.139,
+        "traffic_level": 3,
+        "road_condition": 0.84,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I9",
+        "destination": "I5",
+        "distance": 4.8,
+        "travel_time": 0.102,
+        "traffic_level": 2,
+        "road_condition": 0.88,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I9",
+        "destination": "I10",
+        "distance": 4.6,
+        "travel_time": 0.136,
+        "traffic_level": 3,
+        "road_condition": 0.98,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I9",
+        "destination": "I13",
+        "distance": 5.0,
+        "travel_time": 0.135,
+        "traffic_level": 3,
+        "road_condition": 0.87,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I9",
+        "destination": "T1",
+        "distance": 1.3,
+        "travel_time": 0.033,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I10",
+        "destination": "I6",
+        "distance": 2.4,
+        "travel_time": 0.076,
+        "traffic_level": 3,
+        "road_condition": 0.93,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I10",
+        "destination": "I9",
+        "distance": 4.6,
+        "travel_time": 0.136,
+        "traffic_level": 3,
+        "road_condition": 0.98,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I10",
+        "destination": "I11",
+        "distance": 3.7,
+        "travel_time": 0.076,
+        "traffic_level": 2,
+        "road_condition": 0.92,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I10",
+        "destination": "I14",
+        "distance": 3.4,
+        "travel_time": 0.113,
+        "traffic_level": 3,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I10",
+        "destination": "H1",
+        "distance": 2.1,
+        "travel_time": 0.053,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I10",
+        "destination": "E1",
+        "distance": 3.1,
+        "travel_time": 0.089,
+        "traffic_level": 1,
+        "road_condition": 0.7,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I11",
+        "destination": "I7",
+        "distance": 3.1,
+        "travel_time": 0.068,
+        "traffic_level": 1,
+        "road_condition": 0.76,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I11",
+        "destination": "I10",
+        "distance": 3.7,
+        "travel_time": 0.076,
+        "traffic_level": 2,
+        "road_condition": 0.92,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I11",
+        "destination": "I12",
+        "distance": 3.5,
+        "travel_time": 0.087,
+        "traffic_level": 3,
+        "road_condition": 0.73,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I11",
+        "destination": "I15",
+        "distance": 2.5,
+        "travel_time": 0.066,
+        "traffic_level": 3,
+        "road_condition": 0.75,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I11",
+        "destination": "I8",
+        "distance": 6.1,
+        "travel_time": 0.139,
+        "traffic_level": 3,
+        "road_condition": 0.84,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I11",
+        "destination": "H4",
+        "distance": 2.4,
+        "travel_time": 0.06,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I12",
+        "destination": "I8",
+        "distance": 2.2,
+        "travel_time": 0.049,
+        "traffic_level": 3,
+        "road_condition": 0.71,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I12",
+        "destination": "I11",
+        "distance": 3.5,
+        "travel_time": 0.087,
+        "traffic_level": 3,
+        "road_condition": 0.73,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I12",
+        "destination": "I16",
+        "distance": 2.3,
+        "travel_time": 0.047,
+        "traffic_level": 2,
+        "road_condition": 0.87,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I12",
+        "destination": "T1",
+        "distance": 1.6,
+        "travel_time": 0.04,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I12",
+        "destination": "T2",
+        "distance": 1.5,
+        "travel_time": 0.037,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I13",
+        "destination": "I9",
+        "distance": 5.0,
+        "travel_time": 0.135,
+        "traffic_level": 3,
+        "road_condition": 0.87,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I13",
+        "destination": "I14",
+        "distance": 4.7,
+        "travel_time": 0.145,
+        "traffic_level": 2,
+        "road_condition": 0.73,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I13",
+        "destination": "I15",
+        "distance": 7.9,
+        "travel_time": 0.163,
+        "traffic_level": 1,
+        "road_condition": 0.76,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I13",
+        "destination": "A",
+        "distance": 2.9,
+        "travel_time": 0.058,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": true
+      },
+      {
+        "source": "I14",
+        "destination": "I10",
+        "distance": 3.4,
+        "travel_time": 0.113,
+        "traffic_level": 3,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I14",
+        "destination": "I13",
+        "distance": 4.7,
+        "travel_time": 0.145,
+        "traffic_level": 2,
+        "road_condition": 0.73,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I14",
+        "destination": "I15",
+        "distance": 3.5,
+        "travel_time": 0.093,
+        "traffic_level": 2,
+        "road_condition": 0.81,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I14",
+        "destination": "H2",
+        "distance": 3.4,
+        "travel_time": 0.085,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I15",
+        "destination": "I11",
+        "distance": 2.5,
+        "travel_time": 0.066,
+        "traffic_level": 3,
+        "road_condition": 0.75,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I15",
+        "destination": "I14",
+        "distance": 3.5,
+        "travel_time": 0.093,
+        "traffic_level": 2,
+        "road_condition": 0.81,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I15",
+        "destination": "I16",
+        "distance": 2.5,
+        "travel_time": 0.074,
+        "traffic_level": 3,
+        "road_condition": 0.88,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I15",
+        "destination": "I7",
+        "distance": 7.2,
+        "travel_time": 0.204,
+        "traffic_level": 1,
+        "road_condition": 0.84,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I15",
+        "destination": "I13",
+        "distance": 7.9,
+        "travel_time": 0.163,
+        "traffic_level": 1,
+        "road_condition": 0.76,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I16",
+        "destination": "I12",
+        "distance": 2.3,
+        "travel_time": 0.047,
+        "traffic_level": 2,
+        "road_condition": 0.87,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I16",
+        "destination": "I15",
+        "distance": 2.5,
+        "travel_time": 0.074,
+        "traffic_level": 3,
+        "road_condition": 0.88,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "I16",
+        "destination": "A",
+        "distance": 3.2,
+        "travel_time": 0.071,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "H1",
+        "destination": "I10",
+        "distance": 2.1,
+        "travel_time": 0.053,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "H2",
+        "destination": "I14",
+        "distance": 3.4,
+        "travel_time": 0.085,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "H3",
+        "destination": "I3",
+        "distance": 4.3,
+        "travel_time": 0.107,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "H4",
+        "destination": "I11",
+        "distance": 2.4,
+        "travel_time": 0.06,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "A",
+        "destination": "I16",
+        "distance": 3.2,
+        "travel_time": 0.071,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "A",
+        "destination": "I13",
+        "distance": 2.9,
+        "travel_time": 0.058,
+        "traffic_level": 1,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": true
+      },
+      {
+        "source": "T1",
+        "destination": "I12",
+        "distance": 1.6,
+        "travel_time": 0.04,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "T1",
+        "destination": "I9",
+        "distance": 1.3,
+        "travel_time": 0.033,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "T2",
+        "destination": "I4",
+        "distance": 1.1,
+        "travel_time": 0.028,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "T2",
+        "destination": "I12",
+        "distance": 1.5,
+        "travel_time": 0.037,
+        "traffic_level": 2,
+        "road_condition": 1.0,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      },
+      {
+        "source": "E1",
+        "destination": "I10",
+        "distance": 3.1,
+        "travel_time": 0.089,
+        "traffic_level": 1,
+        "road_condition": 0.7,
+        "available": true,
+        "one_way": false,
+        "priority_lane": false
+      }
+    ]
+  }
+]
